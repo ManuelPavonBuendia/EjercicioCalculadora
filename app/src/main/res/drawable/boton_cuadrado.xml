@@ -1,0 +1,21 @@
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Estado PRESIONADO -->
+    <item android:state_pressed="true">
+        <shape>
+            <solid android:color="#FF9800" />
+            <corners android:radius="0dp" />
+        </shape>
+    </item>
+
+
+    <item>
+        <shape>
+            <solid android:color="#D1C8C8" />
+            <corners android:radius="0dp" />
+        </shape>
+        <shape>
+            <solid android:color="#F0A455" />
+            <corners android:radius="0dp" />
+        </shape>
+    </item>
+</selector>
